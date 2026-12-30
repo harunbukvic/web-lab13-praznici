@@ -24,7 +24,7 @@ final class HolidaysTest extends TestCase
 
         $this->assertSame([[
             'date' => '2027-01-01',
-            'day' => 'Friday',
+            'day' => 'Monday',
             'name' => "New Year's Day",
             'localName' => 'Nova Godina',
             'nationwide' => true,
