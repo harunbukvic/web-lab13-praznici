@@ -2,6 +2,10 @@
 
 ![CI](https://github.com/harunbukvic/web-lab13-praznici/actions/workflows/ci.yml/badge.svg)
 
+**Live:** https://web-lab13-praznici.onrender.com
+
+The free Render instance sleeps after 15 minutes without traffic, so the first request can take up to a minute.
+
 A small PHP app that shows the public holidays of a country for a chosen year.
 Lab 13, IT 2001 Web Programming.
 
@@ -27,3 +31,13 @@ composer install
 php -S localhost:8000 -t public
 vendor/bin/phpunit
 ```
+
+## Deployment
+
+Render builds the `Dockerfile` and deploys `main` with Auto-Deploy set to **After CI Checks Pass**.
+
+## Red run (not deployed)
+
+https://github.com/harunbukvic/web-lab13-praznici/actions/runs/52771479383
+
+Commit `9fd15d1` broke a test on purpose. CI failed, Render did not start a deploy, and `api/health.php` still showed the previous commit, `04c4c2c`.
